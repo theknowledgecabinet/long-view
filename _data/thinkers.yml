@@ -95,6 +95,13 @@
     title: 'The Kindness That Defends Itself: Popper''s Paradox'
     url: /editions/2026-11-12-the-kindness-that-defends-itself-popper-s-paradox/
     colour: '#b86a92'
+- name: Devaka Premawardhana
+  editions:
+  - reading: Rethinking 'Tribalism'
+    year: '2024'
+    title: 'Roots That Set You Free: A Different Kind of Tribe'
+    url: /editions/2026-11-28-roots-that-set-you-free-a-different-kind-of-tribe/
+    colour: '#4f8fb0'
 - name: Edward Said
   editions:
   - reading: Orientalism

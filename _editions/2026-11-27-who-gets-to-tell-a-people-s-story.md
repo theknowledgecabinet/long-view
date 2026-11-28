@@ -55,6 +55,9 @@ image:
 prev:
   url: /editions/2026-11-26-the-invisible-glue-the-quiet-idea-of-civil-religion/
   title: 'The Invisible Glue: The Quiet Idea of Civil Religion'
+next:
+  url: /editions/2026-11-28-roots-that-set-you-free-a-different-kind-of-tribe/
+  title: 'Roots That Set You Free: A Different Kind of Tribe'
 ---
 {% raw %}
 In 1978, a public intellectual named Edward Said did something small that turned out to be enormous: he made the word 'Orientalism' a critical term. It was the name he gave to the way the Western world, through its writers and scholars, habitually pictured the Eastern world, Asia and North Africa, as primitive, irrational and inferior. That, he argued, was not innocent. The scholarly study of the East was 'inextricably tied to the imperialist societies that produced it', which made much of it a tool of power as well as knowledge.
