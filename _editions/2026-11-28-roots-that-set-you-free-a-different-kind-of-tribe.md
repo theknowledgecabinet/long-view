@@ -55,6 +55,9 @@ image:
 prev:
   url: /editions/2026-11-27-who-gets-to-tell-a-people-s-story/
   title: Who Gets to Tell a People's Story
+next:
+  url: /editions/2026-11-29-the-stories-that-bind-a-people-the-week-in-one-page/
+  title: 'The Stories That Bind a People: The Week in One Page'
 ---
 {% raw %}
 We reach for the word 'tribal' whenever politics turns bitter, as if naming something tribal names it. But Premawardhana, an anthropologist who has spent over a decade with the Makhuwa people of northern Mozambique, gently pushes back. When he uses 'tribe' about them, he is not describing a closed, hostile group. He is describing people who, he found, were far more open and mobile than our caricature of a tribe allows.
