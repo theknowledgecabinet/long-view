@@ -43,6 +43,9 @@ image:
 prev:
   url: /editions/2026-11-28-roots-that-set-you-free-a-different-kind-of-tribe/
   title: 'Roots That Set You Free: A Different Kind of Tribe'
+next:
+  url: /editions/2026-11-30-tradition-is-a-recipe-what-we-actually-pass-on/
+  title: 'Tradition Is a Recipe: What We Actually Pass On'
 ---
 {% raw %}
 Monday opened with Lee Harris on pragmatic pacifism. The pre-war men he described, like the American orator William Jennings Bryan, did not refuse war in any form. They refused to fight for selfish national aims, while accepting that a community of nations sometimes has to use force to defend the rules against those who break them. Harris admired them because, in his phrase, they wanted "something imperfect that worked rather than something perfect that didn't." The snag he saw was that someone has to keep those rules, and no nation would let a foreign agent decide when its own children might be called to die.

@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/long-view/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A calm five minutes with a big idea, every evening: the thinkers who help us understand how people live together, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 29 Nov 2026 18:22:36 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 18:43:22 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg</url><title>The Long View</title><link>https://theknowledgecabinet.github.io/long-view/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg"/>
   <itunes:author>The Knowledge Cabinet</itunes:author>
@@ -14,6 +14,18 @@
   <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Tradition Is a Recipe: What We Actually Pass On</title>
+    <link>https://theknowledgecabinet.github.io/long-view/editions/2026-11-30-tradition-is-a-recipe-what-we-actually-pass-on/</link>
+    <guid isPermaLink="false">long-view-26</guid>
+    <pubDate>Mon, 30 Nov 2026 18:43:22 +0000</pubDate>
+    <description>&lt;p&gt;Harris starts from a puzzle that has haunted defenders of tradition for centuries.&lt;/p&gt;&lt;p&gt;Tonight&#x27;s reading: The Future of Tradition: Transmitting the visceral ethical code of civilization, by Lee Harris (2005). &lt;a href=&quot;https://harris.pundicity.com/2433/the-future-of-tradition&quot;&gt;Read it&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Something to think about: Think about the people you grew up around, or the ones around you now. Who was a shining example to you, someone whose way of living you quietly patterned part of yourself on? What did you want to become when you watched them?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theknowledgecabinet.github.io/long-view/editions/2026-11-30-tradition-is-a-recipe-what-we-actually-pass-on/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-11-30-tradition-is-a-recipe-what-we-actually-pass-on/audio.mp3" length="1832060" type="audio/mpeg"/>
+    <itunes:duration>305</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-11-30-tradition-is-a-recipe-what-we-actually-pass-on/share.jpg"/>
+  </item>
   <item>
     <title>The Stories That Bind a People: The Week in One Page</title>
     <link>https://theknowledgecabinet.github.io/long-view/editions/2026-11-29-the-stories-that-bind-a-people-the-week-in-one-page/</link>
