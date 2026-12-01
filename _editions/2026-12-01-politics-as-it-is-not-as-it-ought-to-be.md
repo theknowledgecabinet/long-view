@@ -51,6 +51,9 @@ image:
 prev:
   url: /editions/2026-11-30-tradition-is-a-recipe-what-we-actually-pass-on/
   title: 'Tradition Is a Recipe: What We Actually Pass On'
+next:
+  url: /editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be-2/
+  title: Politics as It Is, Not as It Ought to Be
 ---
 {% raw %}
 In 1513, the year the returning Medici took control of Florence and a few months after his own arrest, torture and banishment, an Italian diplomat began writing a short book of advice for a new ruler. He called it The Prince. Its great original move is that it stops pretending. Where earlier writers had sketched out the perfect, ideal commonwealth in their heads, Machiavelli says he would rather go to the effectual truth of the thing than to the imagination of it. In plain terms: let us look at how politics actually works, not at the neat picture we would like to believe in.

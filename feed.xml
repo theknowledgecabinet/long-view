@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/long-view/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A calm five minutes with a big idea, every evening: the thinkers who help us understand how people live together, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 01 Dec 2026 18:26:31 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 18:30:01 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg</url><title>The Long View</title><link>https://theknowledgecabinet.github.io/long-view/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg"/>
   <itunes:author>The Knowledge Cabinet</itunes:author>
@@ -14,6 +14,18 @@
   <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Politics as It Is, Not as It Ought to Be</title>
+    <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be-2/</link>
+    <guid isPermaLink="false">long-view-28</guid>
+    <pubDate>Tue, 01 Dec 2026 18:30:01 +0000</pubDate>
+    <description>&lt;p&gt;In 1513, the year the returning Medici took control of Florence and a few months after his own arrest, torture and banishment, an Italian diplomat began writing a short book of advice for a new ruler. He called it The Prince.&lt;/p&gt;&lt;p&gt;Tonight&#x27;s reading: The Prince, by Niccolò Machiavelli (1532). &lt;a href=&quot;https://en.wikipedia.org/wiki/The_Prince&quot;&gt;Read it&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Something to think about: Where in your own corner of life do you tend to plan from how things are, and where do you let how you wish things to be quietly run your decisions?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theknowledgecabinet.github.io/long-view/editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be-2/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be-2/audio.mp3" length="1147772" type="audio/mpeg"/>
+    <itunes:duration>191</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be-2/share.jpg"/>
+  </item>
   <item>
     <title>Politics as It Is, Not as It Ought to Be</title>
     <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be/</link>
