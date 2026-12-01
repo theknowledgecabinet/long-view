@@ -81,6 +81,13 @@
     title: 'The Glue That Holds Civilisation Together: Ibn Khaldun''s Asabiyyah'
     url: /editions/2026-11-05-the-glue-that-holds-civilisation-together-ibn-khaldun-s/
     colour: '#5f9e7f'
+- name: Niccolò Machiavelli
+  editions:
+  - reading: The Prince
+    year: '1532'
+    title: Politics as It Is, Not as It Ought to Be
+    url: /editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be/
+    colour: '#4c9a9c'
 - name: Steven Pinker
   editions:
   - reading: 'The Better Angels of Our Nature: Why Violence Has Declined'

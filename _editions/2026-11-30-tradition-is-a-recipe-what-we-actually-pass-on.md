@@ -51,6 +51,9 @@ image:
 prev:
   url: /editions/2026-11-29-the-stories-that-bind-a-people-the-week-in-one-page/
   title: 'The Stories That Bind a People: The Week in One Page'
+next:
+  url: /editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be/
+  title: Politics as It Is, Not as It Ought to Be
 ---
 {% raw %}
 Harris starts from a puzzle that has haunted defenders of tradition for centuries. The moment a society realises that others live differently, its own customs stop being obvious and become debatable, and the question follows: can reason justify tradition? In his view it cannot, because in any contest between tradition and reason, reason wins. Defend a dietary law as good medical advice, and the medical handbook supersedes the law. This is why he walks, generously and in detail, through the famous defences that have failed: tradition as a useful fiction for the masses, which is elegant but patronising; the Burkean argument from skepticism, which says we cannot know the consequences of discarding customs but never commits to any particular one; and Hayek's evolutionary defence, in which a tradition counts as fit if it keeps a community alive. Harris shows the trouble with this last one using Popper's fable of the village that believed tigers were harmless, where the belief died out because those who acted on it were eventually eaten up by tigers. The fable seems to offer a clean solution at first, a tradition that leads a community to its own extinction is irrational and should go, but Harris notices the catch. Almost no tradition actually leads to the biological elimination of its people, so the standard turns out to be so weak that virtually every known tradition qualifies as good.
