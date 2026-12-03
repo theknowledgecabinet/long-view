@@ -41,7 +41,7 @@ image:
   licence_url: null
   page: https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg
 prev:
-  url: /editions/2026-11-14-the-man-who-went-round-the-squirrel-2/
+  url: /editions/2026-11-14-the-man-who-went-round-the-squirrel/
   title: The Man Who Went Round the Squirrel
 next:
   url: /editions/2026-11-16-the-citizen-of-nowhere-harris-on-patriotism-and-the-world/

@@ -49,7 +49,7 @@ image:
   licence_url: https://creativecommons.org/licenses/by-sa/4.0
   page: https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16.jpg
 prev:
-  url: /editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be-2/
+  url: /editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be/
   title: Politics as It Is, Not as It Ought to Be
 ---
 {% raw %}
