@@ -90,6 +90,13 @@
     title: Politics as It Is, Not as It Ought to Be
     url: /editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be/
     colour: '#4c9a9c'
+- name: Eric Voegelin and others
+  editions:
+  - reading: Secular religion
+    year: '1938'
+    title: When Politics Wears the Face of Religion
+    url: /editions/2026-12-03-when-politics-wears-the-face-of-religion/
+    colour: '#9a6fc4'
 - name: Steven Pinker
   editions:
   - reading: 'The Better Angels of Our Nature: Why Violence Has Declined'

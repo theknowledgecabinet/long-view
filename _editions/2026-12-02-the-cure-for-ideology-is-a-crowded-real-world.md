@@ -51,6 +51,9 @@ image:
 prev:
   url: /editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be/
   title: Politics as It Is, Not as It Ought to Be
+next:
+  url: /editions/2026-12-03-when-politics-wears-the-face-of-religion/
+  title: When Politics Wears the Face of Religion
 ---
 {% raw %}
 In 1951, Hannah Arendt published The Origins of Totalitarianism and gave a name to something that had not had one before. Her claim was that Nazism and Stalinism were a "novel form of government" that "differs essentially from other forms of political oppression known to us such as despotism, tyranny and dictatorship." The older rulers, from despot to dictator, crushed their political opponents. What she was describing did something different, and stranger, to the people living under it.
