@@ -22,6 +22,11 @@ bigger_picture: 'The idea has kept its work going because secularization emptied
 bigger_heading: The bigger picture
 other_side: 'Rousseau saw the same question from the other end, and his answer reads less like a warning than a hope. He did not treat the religious shape of politics as a disease to be named but as a need every society must meet: people bind themselves to a common life through shared symbols, and his civil religion was meant to create the links necessary for political unity around the state, in place of a church whose teaching drew men away from earthly matters. Rousseau and the Voegelin tradition each help us see one half of the same truth, that shared meaning is what a society needs to survive, and the shape that meaning takes decides whether it feels like a home or a demand.'
 question: Think of the shared symbols in your own community, the songs, the stories told at funerals and at the start of the year, the flags. Which of them feel like a home, and which, if any, have started to feel like a demand? What does that tell you about the kind of belief a society can carry healthily?
+audio:
+  url: /assets/editions/2026-12-03-when-politics-wears-the-face-of-religion/audio.mp3
+  bytes: 1745084
+  seconds: 291
+  length: 5 min
 image:
   card:
     url: /assets/editions/2026-12-03-when-politics-wears-the-face-of-religion/card.webp
