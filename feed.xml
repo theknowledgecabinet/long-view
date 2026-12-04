@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/long-view/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A calm five minutes with a big idea, every evening: the thinkers who help us understand how people live together, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 03 Dec 2026 18:32:24 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 18:18:58 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg</url><title>The Long View</title><link>https://theknowledgecabinet.github.io/long-view/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg"/>
   <itunes:author>The Knowledge Cabinet</itunes:author>
@@ -14,6 +14,18 @@
   <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>How to Stay One Without All Thinking the Same</title>
+    <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-04-how-to-stay-one-without-all-thinking-the-same/</link>
+    <guid isPermaLink="false">long-view-31</guid>
+    <pubDate>Fri, 04 Dec 2026 18:18:58 +0000</pubDate>
+    <description>&lt;p&gt;In a free society people disagree about almost everything that really matters. They worship different gods or none at all, they have different ideas of a good life, different pictures of what is right and wrong.&lt;/p&gt;&lt;p&gt;Tonight&#x27;s reading: Political Liberalism, by John Rawls (1993). &lt;a href=&quot;https://plato.stanford.edu/entries/rawls/&quot;&gt;Read it&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Something to think about: Is there a place in your own life where people who think very differently still manage to share the same ground, and what does that shared ground actually look like there?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theknowledgecabinet.github.io/long-view/editions/2026-12-04-how-to-stay-one-without-all-thinking-the-same/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-04-how-to-stay-one-without-all-thinking-the-same/audio.mp3" length="1483004" type="audio/mpeg"/>
+    <itunes:duration>247</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-04-how-to-stay-one-without-all-thinking-the-same/share.jpg"/>
+  </item>
   <item>
     <title>When Politics Wears the Face of Religion</title>
     <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-03-when-politics-wears-the-face-of-religion/</link>

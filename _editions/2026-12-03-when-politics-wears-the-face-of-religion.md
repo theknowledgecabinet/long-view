@@ -51,6 +51,9 @@ image:
 prev:
   url: /editions/2026-12-02-the-cure-for-ideology-is-a-crowded-real-world/
   title: The Cure for Ideology Is a Crowded, Real World
+next:
+  url: /editions/2026-12-04-how-to-stay-one-without-all-thinking-the-same/
+  title: How to Stay One Without All Thinking the Same
 ---
 {% raw %}
 There is a strange family of belief systems that has the shape of religion but does not believe in anything religious. A political religion is a communal creed centred on a state, a party or an idea rather than a god, and it borrows everything else that makes religion feel binding: symbols, myths, rituals, a liturgical calendar, and an overwhelming sense of the sacred. Some of them wore their religious shape openly, such as the Cult of Reason and the Cult of the Supreme Being in Revolutionary France, and the Olympism that Pierre de Coubertin, the founder of the modern Olympic Games, described as a secular religion. Others, from various forms of communism to fascism and Nazism, were named as political religions by the scholars who studied them.

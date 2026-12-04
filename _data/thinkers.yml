@@ -123,6 +123,13 @@
     title: 'Roots That Set You Free: A Different Kind of Tribe'
     url: /editions/2026-11-28-roots-that-set-you-free-a-different-kind-of-tribe/
     colour: '#4f8fb0'
+- name: John Rawls
+  editions:
+  - reading: Political Liberalism
+    year: '1993'
+    title: How to Stay One Without All Thinking the Same
+    url: /editions/2026-12-04-how-to-stay-one-without-all-thinking-the-same/
+    colour: '#5f9e7f'
 - name: Edward Said
   editions:
   - reading: Orientalism
