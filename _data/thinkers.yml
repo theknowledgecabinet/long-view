@@ -12,6 +12,13 @@
     title: 'The Invisible Glue: The Quiet Idea of Civil Religion'
     url: /editions/2026-11-26-the-invisible-glue-the-quiet-idea-of-civil-religion/
     colour: '#5f9e7f'
+- name: Melvyn Bragg
+  editions:
+  - reading: Rome and European Civilization
+    year: '2001'
+    title: 'Rome: The Idea That Outlived the Empire'
+    url: /editions/2026-12-05-rome-the-idea-that-outlived-the-empire/
+    colour: '#6d9a4d'
 - name: Jonathan Haidt, Craig Joseph, and colleagues
   editions:
   - reading: Moral foundations theory

@@ -51,6 +51,9 @@ image:
 prev:
   url: /editions/2026-12-03-when-politics-wears-the-face-of-religion/
   title: When Politics Wears the Face of Religion
+next:
+  url: /editions/2026-12-05-rome-the-idea-that-outlived-the-empire/
+  title: 'Rome: The Idea That Outlived the Empire'
 ---
 {% raw %}
 In a free society people disagree about almost everything that really matters. They worship different gods or none at all, they have different ideas of a good life, different pictures of what is right and wrong. And yet any country can have only one set of laws. So John Rawls asked two questions that sit at the heart of social cohesion. How is it fair, or legitimate, to bind everyone to one law when their deepest beliefs are so different? And why would a person choose to obey that law, when it was made by people who do not share her values at all?
