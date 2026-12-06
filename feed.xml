@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/long-view/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A calm five minutes with a big idea, every evening: the thinkers who help us understand how people live together, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:31:13 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 18:16:02 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg</url><title>The Long View</title><link>https://theknowledgecabinet.github.io/long-view/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg"/>
   <itunes:author>The Knowledge Cabinet</itunes:author>
@@ -14,6 +14,18 @@
   <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Six Ways to Hold a People Together: The Week in One Page</title>
+    <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-06-six-ways-to-hold-a-people-together-the-week-in-one-page/</link>
+    <guid isPermaLink="false">long-view-33</guid>
+    <pubDate>Sun, 06 Dec 2026 18:16:02 +0000</pubDate>
+    <description>&lt;p&gt;Monday opened the week with Lee Harris on the future of tradition. A tradition is not primarily a set of beliefs to be argued about.&lt;/p&gt;&lt;p&gt;Something to think about: If the week&amp;#x27;s lesson is that a civilisation is a story a people keep telling, what story is your community telling about itself? And which part of it would you quietly like to pass on?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theknowledgecabinet.github.io/long-view/editions/2026-12-06-six-ways-to-hold-a-people-together-the-week-in-one-page/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-06-six-ways-to-hold-a-people-together-the-week-in-one-page/audio.mp3" length="1816508" type="audio/mpeg"/>
+    <itunes:duration>303</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-06-six-ways-to-hold-a-people-together-the-week-in-one-page/share.jpg"/>
+  </item>
   <item>
     <title>Rome: The Idea That Outlived the Empire</title>
     <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-05-rome-the-idea-that-outlived-the-empire/</link>

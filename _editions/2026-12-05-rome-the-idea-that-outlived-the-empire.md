@@ -55,6 +55,9 @@ image:
 prev:
   url: /editions/2026-12-04-how-to-stay-one-without-all-thinking-the-same/
   title: How to Stay One Without All Thinking the Same
+next:
+  url: /editions/2026-12-06-six-ways-to-hold-a-people-together-the-week-in-one-page/
+  title: 'Six Ways to Hold a People Together: The Week in One Page'
 ---
 {% raw %}
 Melvyn Bragg opens a big question in a very human way. What was the idea of Rome that demanded such devotion, he asks? Not the marble, the roads or the legions, but something a people carried in their heads and hearts, an identity that could, in his words, export its values to the greatest Empire the world had ever seen. To find it, the programme starts with the myths the city told itself: Romulus and Remus, the sons of Mars, raised by a she wolf in the woods of Latium; the Sabine women; and Aeneas, the Trojan general, wrecked off Carthage, loved by Dido, and finally founding a new civilisation on the Tiber's banks.
