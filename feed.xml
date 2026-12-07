@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/long-view/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A calm five minutes with a big idea, every evening: the thinkers who help us understand how people live together, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 06 Dec 2026 18:16:02 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 18:22:39 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg</url><title>The Long View</title><link>https://theknowledgecabinet.github.io/long-view/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg"/>
   <itunes:author>The Knowledge Cabinet</itunes:author>
@@ -14,6 +14,18 @@
   <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>The Fear That Makes Peace Possible</title>
+    <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-07-the-fear-that-makes-peace-possible/</link>
+    <guid isPermaLink="false">long-view-34</guid>
+    <pubDate>Mon, 07 Dec 2026 18:22:39 +0000</pubDate>
+    <description>&lt;p&gt;Harris opens with a small, very human moment: the attempt to rename the &amp;quot;suicide bomber&amp;quot; a &amp;quot;homicide bomber.&amp;quot; He concedes the flinch is understandable, then makes his case.&lt;/p&gt;&lt;p&gt;Tonight&#x27;s reading: Taking the Terror Cult Seriously, by Lee Harris (2003). &lt;a href=&quot;https://harris.pundicity.com/2346/taking-the-terror-cult-seriously&quot;&gt;Read it&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Something to think about: In your own world, what does the community you belong to quietly teach its young to admire, and what does it teach them to fear?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theknowledgecabinet.github.io/long-view/editions/2026-12-07-the-fear-that-makes-peace-possible/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-07-the-fear-that-makes-peace-possible/audio.mp3" length="1527932" type="audio/mpeg"/>
+    <itunes:duration>255</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-07-the-fear-that-makes-peace-possible/share.jpg"/>
+  </item>
   <item>
     <title>Six Ways to Hold a People Together: The Week in One Page</title>
     <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-06-six-ways-to-hold-a-people-together-the-week-in-one-page/</link>

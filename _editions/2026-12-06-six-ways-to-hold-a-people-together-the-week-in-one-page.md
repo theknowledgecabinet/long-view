@@ -43,6 +43,9 @@ image:
 prev:
   url: /editions/2026-12-05-rome-the-idea-that-outlived-the-empire/
   title: 'Rome: The Idea That Outlived the Empire'
+next:
+  url: /editions/2026-12-07-the-fear-that-makes-peace-possible/
+  title: The Fear That Makes Peace Possible
 ---
 {% raw %}
 Monday opened the week with Lee Harris on the future of tradition. A tradition is not primarily a set of beliefs to be argued about. It is first a visceral code of commands and prohibitions, the embodied wiring passed on through honour and shame that tells us how to act before we have had time to think. The myths that justify the code come second, and when they collapse under questioning, the whole tradition becomes vulnerable. His most human example is a mother who will not let her son pull a cat's tail. She is not debating animal welfare. She is building a child who can no longer imagine himself as the kind of person who would do it. Harris adds that a tradition is a recipe: it says what must be done to make a certain kind of community, and where you are free to improvise. A civilisation must pass on the china, the recipe, and the cook, and it persists when its people feel an ethical obligation to their children's children. The best teacher is a shining example: a real, flawed person who has mastered their own weakness, not a fantasy hero exempt from it.
