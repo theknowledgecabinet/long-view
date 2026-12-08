@@ -175,3 +175,10 @@
     title: 'The City That Taught Greece: Pericles'' Oration for the Dead'
     url: /editions/2026-11-24-the-city-that-taught-greece-pericles-oration-for-the-dead/
     colour: '#c48a3f'
+- name: Alexis de Tocqueville
+  editions:
+  - reading: Democracy in America
+    year: 1835 and 1840
+    title: The Quiet Habits That Hold a Democracy Together
+    url: /editions/2026-12-08-the-quiet-habits-that-hold-a-democracy-together/
+    colour: '#b86a92'

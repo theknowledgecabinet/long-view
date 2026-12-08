@@ -55,6 +55,9 @@ image:
 prev:
   url: /editions/2026-12-06-six-ways-to-hold-a-people-together-the-week-in-one-page/
   title: 'Six Ways to Hold a People Together: The Week in One Page'
+next:
+  url: /editions/2026-12-08-the-quiet-habits-that-hold-a-democracy-together/
+  title: The Quiet Habits That Hold a Democracy Together
 ---
 {% raw %}
 Harris opens with a small, very human moment: the attempt to rename the "suicide bomber" a "homicide bomber." He concedes the flinch is understandable, then makes his case. If we are to understand what is actually happening, he writes, we must "take the contemporary Islamic terror cult seriously," and at the heart of that cult sits the symbol of the martyr. He groups it with the one other historical type that defeats established social orders, the warrior cult, and finds the single thing both share: the "systematic eradication of the fear of violent death," which lets them "defeat even the best effort of settled bourgeois existence."
