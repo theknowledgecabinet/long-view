@@ -31,6 +31,27 @@ audio:
   bytes: 1632188
   seconds: 272
   length: 5 min
+image:
+  card:
+    url: /assets/editions/2026-12-09-the-man-who-doubted-the-blueprint/card.webp
+    w: 400
+    h: 300
+  medium:
+    url: /assets/editions/2026-12-09-the-man-who-doubted-the-blueprint/medium.webp
+    w: 800
+    h: 600
+  large:
+    url: /assets/editions/2026-12-09-the-man-who-doubted-the-blueprint/large.webp
+    w: 1400
+    h: 1050
+  share:
+    url: /assets/editions/2026-12-09-the-man-who-doubted-the-blueprint/share.jpg
+  color: '#6d7c97'
+  alt: The Centre Building at LSE replaced a ramshackle collection of older buildings which can been accumulated by the school along Houghton Street. The construction also created a moderately sized square in front, currently known as LSE Square.
+  artist: Shadowssettle
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Centre_Building,_LSE_from_LSE_Square.jpg
 prev:
   url: /editions/2026-12-08-the-quiet-habits-that-hold-a-democracy-together/
   title: The Quiet Habits That Hold a Democracy Together
