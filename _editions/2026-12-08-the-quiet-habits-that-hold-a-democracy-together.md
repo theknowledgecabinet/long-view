@@ -58,6 +58,9 @@ image:
 prev:
   url: /editions/2026-12-07-the-fear-that-makes-peace-possible/
   title: The Fear That Makes Peace Possible
+next:
+  url: /editions/2026-12-09-the-man-who-doubted-the-blueprint/
+  title: The Man Who Doubted the Blueprint
 ---
 {% raw %}
 In 1831 the Frenchman Alexis de Tocqueville and his companion Gustave de Beaumont went to America, officially to study its prisons, and used the chance to spend nine months looking at the society itself. What struck him was a change that had been running for centuries. The social and economic conditions of men had grown more equal, and the old aristocracy was slowly fading away. He described this as a "providential fact" and an "irresistible revolution", and his book asks a deceptively simple question. Why did a republican democracy hold together in America when it so often failed elsewhere?

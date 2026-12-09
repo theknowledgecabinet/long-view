@@ -102,6 +102,13 @@
     title: Politics as It Is, Not as It Ought to Be
     url: /editions/2026-12-01-politics-as-it-is-not-as-it-ought-to-be/
     colour: '#4c9a9c'
+- name: Michael Oakeshott
+  editions:
+  - reading: Rationalism in Politics
+    year: '1947'
+    title: The Man Who Doubted the Blueprint
+    url: /editions/2026-12-09-the-man-who-doubted-the-blueprint/
+    colour: '#4c9a9c'
 - name: Eric Voegelin and others
   editions:
   - reading: Secular religion

@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/long-view/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A calm five minutes with a big idea, every evening: the thinkers who help us understand how people live together, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 08 Dec 2026 18:48:31 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 18:50:28 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg</url><title>The Long View</title><link>https://theknowledgecabinet.github.io/long-view/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg"/>
   <itunes:author>The Knowledge Cabinet</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>The Man Who Doubted the Blueprint</title>
+    <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-09-the-man-who-doubted-the-blueprint/</link>
+    <guid isPermaLink="false">long-view-36</guid>
+    <pubDate>Wed, 09 Dec 2026 18:50:28 +0000</pubDate>
+    <description>&lt;p&gt;Michael Oakeshott, the English political philosopher who spent his later years at the London School of Economics, took his clearest aim at one of modern politics&amp;#x27; most seductive ideas, which he called rationalism.&lt;/p&gt;&lt;p&gt;Tonight&#x27;s reading: Rationalism in Politics, by Michael Oakeshott (1947). &lt;a href=&quot;https://plato.stanford.edu/entries/oakeshott/&quot;&gt;Read it&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Something to think about: Think of a decision you have to make soon, at work or at home. Do you find yourself reaching for a rule or a plan that promises to give the right answer, or for the quieter kind of judgement that comes only from having lived with the problem before?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theknowledgecabinet.github.io/long-view/editions/2026-12-09-the-man-who-doubted-the-blueprint/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-09-the-man-who-doubted-the-blueprint/audio.mp3" length="1632188" type="audio/mpeg"/>
+    <itunes:duration>272</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>The Quiet Habits That Hold a Democracy Together</title>
     <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-08-the-quiet-habits-that-hold-a-democracy-together/</link>
