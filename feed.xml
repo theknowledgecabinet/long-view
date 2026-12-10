@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/long-view/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A calm five minutes with a big idea, every evening: the thinkers who help us understand how people live together, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 09 Dec 2026 18:50:28 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 18:16:08 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg</url><title>The Long View</title><link>https://theknowledgecabinet.github.io/long-view/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg"/>
   <itunes:author>The Knowledge Cabinet</itunes:author>
@@ -14,6 +14,18 @@
   <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>The Noble Lie: The Story a City Tells Itself</title>
+    <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-10-the-noble-lie-the-story-a-city-tells-itself/</link>
+    <guid isPermaLink="false">long-view-37</guid>
+    <pubDate>Thu, 10 Dec 2026 18:16:08 +0000</pubDate>
+    <description>&lt;p&gt;In Book III of the Republic, Socrates tells the citizens of his ideal city a story: the gods made every person from a different metal.&lt;/p&gt;&lt;p&gt;Tonight&#x27;s reading: Noble lie, by Plato (c. 375 BC). &lt;a href=&quot;https://en.wikipedia.org/wiki/Noble_lie&quot;&gt;Read it&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Something to think about: Think of the small stories your own community, family or workplace tells itself about who it is. Which of them still feel true, and which have you started to notice are quietly wearing thin?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theknowledgecabinet.github.io/long-view/editions/2026-12-10-the-noble-lie-the-story-a-city-tells-itself/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-10-the-noble-lie-the-story-a-city-tells-itself/audio.mp3" length="1346780" type="audio/mpeg"/>
+    <itunes:duration>224</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-10-the-noble-lie-the-story-a-city-tells-itself/share.jpg"/>
+  </item>
   <item>
     <title>The Man Who Doubted the Blueprint</title>
     <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-09-the-man-who-doubted-the-blueprint/</link>

@@ -55,6 +55,9 @@ image:
 prev:
   url: /editions/2026-12-08-the-quiet-habits-that-hold-a-democracy-together/
   title: The Quiet Habits That Hold a Democracy Together
+next:
+  url: /editions/2026-12-10-the-noble-lie-the-story-a-city-tells-itself/
+  title: 'The Noble Lie: The Story a City Tells Itself'
 ---
 {% raw %}
 Michael Oakeshott, the English political philosopher who spent his later years at the London School of Economics, took his clearest aim at one of modern politics' most seductive ideas, which he called rationalism. He did not mean the everyday habit of using our heads, but something more specific, the belief that an action or policy is rational only when it rests on knowledge whose truth can be demonstrated. In essays gathered in Rationalism in Politics and Other Essays, he argued that this belief is, in his view, illusory, and that political discourse can cause disasters when these points are overlooked.

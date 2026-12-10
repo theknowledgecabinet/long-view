@@ -123,6 +123,13 @@
     title: The Long Arc Towards a Gentler World
     url: /editions/2026-11-13-the-long-arc-towards-a-gentler-world/
     colour: '#6d9a4d'
+- name: Plato
+  editions:
+  - reading: Noble lie
+    year: c. 375 BC
+    title: 'The Noble Lie: The Story a City Tells Itself'
+    url: /editions/2026-12-10-the-noble-lie-the-story-a-city-tells-itself/
+    colour: '#c48a3f'
 - name: Karl Popper
   editions:
   - reading: The Open Society and Its Enemies
