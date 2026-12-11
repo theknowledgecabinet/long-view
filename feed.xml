@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/long-view/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A calm five minutes with a big idea, every evening: the thinkers who help us understand how people live together, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 10 Dec 2026 18:16:08 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 18:13:42 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg</url><title>The Long View</title><link>https://theknowledgecabinet.github.io/long-view/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/podcast-cover.jpg"/>
   <itunes:author>The Knowledge Cabinet</itunes:author>
@@ -14,6 +14,18 @@
   <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>The Enemy We Should Have Known: Berman&#x27;s Terror and Liberalism</title>
+    <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-11-the-enemy-we-should-have-known-berman-s-terror-and/</link>
+    <guid isPermaLink="false">long-view-38</guid>
+    <pubDate>Fri, 11 Dec 2026 18:13:42 +0000</pubDate>
+    <description>&lt;p&gt;Paul Berman&amp;#x27;s 2003 book opened with a claim that many Americans did not want to hear: that modern Islamist groups such as al Qaeda share fundamental ideological elements with fascism and the other 20th-century Western totalitarian movements.&lt;/p&gt;&lt;p&gt;Tonight&#x27;s reading: Terror and Liberalism, by Paul Berman (2003). &lt;a href=&quot;https://en.wikipedia.org/wiki/Terror_and_Liberalism&quot;&gt;Read it&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Something to think about: When we meet something frightening that we cannot explain, how easily do we call it foreign. How much of what we fear did we, in the end, grow up with?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theknowledgecabinet.github.io/long-view/editions/2026-12-11-the-enemy-we-should-have-known-berman-s-terror-and/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-11-the-enemy-we-should-have-known-berman-s-terror-and/audio.mp3" length="1275932" type="audio/mpeg"/>
+    <itunes:duration>213</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://theknowledgecabinet.github.io/long-view/assets/editions/2026-12-11-the-enemy-we-should-have-known-berman-s-terror-and/share.jpg"/>
+  </item>
   <item>
     <title>The Noble Lie: The Story a City Tells Itself</title>
     <link>https://theknowledgecabinet.github.io/long-view/editions/2026-12-10-the-noble-lie-the-story-a-city-tells-itself/</link>

@@ -51,6 +51,9 @@ image:
 prev:
   url: /editions/2026-12-09-the-man-who-doubted-the-blueprint/
   title: The Man Who Doubted the Blueprint
+next:
+  url: /editions/2026-12-11-the-enemy-we-should-have-known-berman-s-terror-and/
+  title: 'The Enemy We Should Have Known: Berman''s Terror and Liberalism'
 ---
 {% raw %}
 In Book III of the Republic, Socrates tells the citizens of his ideal city a story: the gods made every person from a different metal. Gold is mixed into those who are to rule, silver into their helpers, and iron and bronze into the farmers and craftsmen. Plato called this the noble lie, a gennaion pseudos in the Greek, a myth that lives in a society, whether it grows up on its own or is planted by the wise, to keep the peace and serve the greater good.
